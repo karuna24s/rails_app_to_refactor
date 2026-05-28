@@ -11,8 +11,9 @@ Rails.application.routes.draw do
       put 'incomplete'
     end
   end
-
-  resources :todo_lists do
+# Nit: avoid nested routes to avoid bloated controllers with complicate db queries
+# todo_lists/1/todos/1
+  resources :todo_lists
     resources :todos do
       member do
         put 'complete'

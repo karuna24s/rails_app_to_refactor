@@ -18,6 +18,7 @@ gem 'puma', '~> 6.0', '>= 6.0.2'
 # Use Redis adapter to run Action Cable in production
 # gem 'redis', '~> 5.0', '>= 5.0.6'
 
+# Refactor: Use bcrypt gem for password hashing and validation instead of the User controller and model.
 # Use Active Model has_secure_password
 # gem 'bcrypt', '~> 3.1', '>= 3.1.18'
 
